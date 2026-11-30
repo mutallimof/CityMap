@@ -1,95 +1,95 @@
 {
- "generated": "2026-11-29T12:08:18.300Z",
+ "generated": "2026-11-30T13:56:03.411Z",
  "venues": {
   "arter": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
-   "count": 20
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
+   "count": 24
   },
   "akbank-sanat": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
-   "count": 2,
-   "unplaced": 4,
-   "message": "not on the map: Halis Kurtça Kültür Merkezi · Beyoğlu ÖZGEM Özel Gereksinimli Bireyler Eğitim Merkezi · Çevrimiçi Platform – Zoom"
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
+   "count": 1,
+   "unplaced": 9,
+   "message": "not on the map: Beyoğlu ÖZGEM Özel Gereksinimli Bireyler Eğitim Merkezi · Çevrimiçi Platform – Zoom · Postane İstanbul · Minerva Han"
   },
   "sehir-tiyatrolari": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
-   "count": 57,
-   "unplaced": 5,
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
+   "count": 46,
+   "unplaced": 10,
    "message": "not on the map: Üsküdar Kerem Yılmazer Sahnesi."
   },
   "istanbul-modern": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
    "count": 3,
    "message": "2 list page(s), 4 detail link(s), 0 without a date"
   },
   "salt": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
    "count": 10,
    "unplaced": 5,
    "message": "2 list page(s), 23 detail link(s), 3 without a date"
   },
   "pera": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
-   "count": 1,
-   "message": "1 list page(s), 3 detail link(s), 0 without a date"
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
+   "count": 4,
+   "message": "1 list page(s), 4 detail link(s), 0 without a date"
   },
   "ibb-kultur": {
    "status": "failed",
-   "lastRun": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
    "count": 0,
    "message": "fetch failed (Connect Timeout Error (attempted address: kultursanat.istanbul:443, timeout: 10000ms))"
   },
   "borusan": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
    "count": 5,
    "message": "2 list page(s), 7 detail link(s), 0 without a date"
   },
   "iksv": {
    "status": "empty",
-   "lastRun": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
    "lastOk": "2026-10-11T14:09:36.552Z",
    "count": 0,
    "message": "4 list page(s), 0 detail link(s), 0 without a date"
   },
   "salon-iksv": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
    "count": 11
   },
   "crr": {
    "status": "failed",
-   "lastRun": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
    "count": 0,
    "message": "fetch failed (Connect Timeout Error (attempted address: www.crrkonsersalonu.org:443, timeout: 10000ms))"
   },
   "zorlu-psm": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
    "count": 150,
-   "message": "2 list page(s), 76 detail link(s), 6 without a date"
+   "message": "2 list page(s), 66 detail link(s), 5 without a date"
   },
   "akm": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
-   "count": 8,
-   "message": "2 list page(s), 9 detail link(s), 1 without a date"
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
+   "count": 7,
+   "message": "2 list page(s), 7 detail link(s), 0 without a date"
   },
   "moda-sahnesi": {
    "status": "skipped",
@@ -99,68 +99,67 @@
   },
   "nardis": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
    "count": 25,
-   "message": "1 list page(s), 28 detail link(s), 0 without a date"
+   "message": "1 list page(s), 29 detail link(s), 0 without a date"
   },
   "babylon": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
    "count": 12,
    "message": "2 list page(s), 12 detail link(s), 0 without a date"
   },
   "fisekhane": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
    "count": 15
   },
   "dasdas": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
-   "count": 61
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
+   "count": 59
   },
   "kumbaraci50": {
-   "status": "kept",
-   "lastRun": "2026-11-29T12:08:18.300Z",
+   "status": "empty",
+   "lastRun": "2026-11-30T13:56:03.411Z",
    "lastOk": "2026-11-28T11:57:10.846Z",
-   "count": 1,
-   "message": "0 events now (layout change?)"
+   "count": 0
   },
   "borusan-contemporary": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
    "count": 2
   },
   "galata-rum-okulu": {
    "status": "kept",
-   "lastRun": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
    "lastOk": "2026-11-17T12:01:29.266Z",
    "count": 1,
    "message": "0 events now (layout change?)"
   },
   "sakip-sabanci": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
    "count": 1
   },
   "uniq": {
    "status": "failed",
-   "lastRun": "2026-11-29T12:08:18.300Z",
+   "lastRun": "2026-11-30T13:56:03.411Z",
    "lastOk": "2026-11-02T11:23:16.936Z",
-   "count": 6,
+   "count": 4,
    "message": "programme: no event cards (layout changed?)"
   },
   "bkm": {
    "status": "ok",
-   "lastRun": "2026-11-29T12:08:18.300Z",
-   "lastOk": "2026-11-29T12:08:18.300Z",
-   "count": 10
+   "lastRun": "2026-11-30T13:56:03.411Z",
+   "lastOk": "2026-11-30T13:56:03.411Z",
+   "count": 9
   }
  }
 }
