@@ -8,8 +8,8 @@
  "publisher": "S.S. Turizm ve Yolcu Deniz Taşıyıcılar Kooperatifi (Turyol)",
  "url": "https://www.turyol.com/Home/Tarifeler",
  "validFrom": "2026-10-13",
- "validTo": "2027-01-17",
- "generated": "2026-12-03",
+ "validTo": "2027-01-23",
+ "generated": "2026-12-09",
  "lines": {
   "turyol-kadikoy-karakoy-eminonu": {
    "pdf": [
@@ -2717,10 +2717,10 @@
     }
    ],
    "url": "https://www.turyol.com/Home/Tarifeler",
-   "fetched": "2026-12-03T02:46:07.010Z",
+   "fetched": "2026-12-09T17:07:38.760Z",
    "holidays": "none",
    "validFrom": "2026-10-13",
-   "validTo": "2027-01-17"
+   "validTo": "2027-01-23"
   },
   "turyol-uskudar-karakoy-eminonu": {
    "pdf": [
@@ -5352,10 +5352,10 @@
     }
    ],
    "url": "https://www.turyol.com/Home/Tarifeler",
-   "fetched": "2026-12-03T02:46:07.010Z",
+   "fetched": "2026-12-09T17:07:38.760Z",
    "holidays": "none",
    "validFrom": "2026-10-13",
-   "validTo": "2027-01-17"
+   "validTo": "2027-01-23"
   },
   "turyol-karakoy-kadikoy-metro": {
    "pdf": [
@@ -5490,10 +5490,10 @@
     }
    ],
    "url": "https://www.turyol.com/Home/Tarifeler",
-   "fetched": "2026-12-03T02:46:07.010Z",
+   "fetched": "2026-12-09T17:07:38.760Z",
    "holidays": "none",
    "validFrom": "2026-10-13",
-   "validTo": "2027-01-17"
+   "validTo": "2027-01-23"
   }
  }
 }
