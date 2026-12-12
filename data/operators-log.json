@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:57:28.565Z",
+ "generated": "2026-12-12T18:39:26.621Z",
  "operators": {
   "turyol": {
    "at": "2026-12-09T17:07:38.760Z",
@@ -11,7 +11,7 @@
    }
   },
   "dentur": {
-   "at": "2026-12-11T19:57:28.565Z",
+   "at": "2026-12-12T18:39:26.621Z",
    "status": "failed",
    "lines": {
     "dentur-uskudar-kabatas": "failed: no departure columns on the page (kept the last good read)"
