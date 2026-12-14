@@ -109,6 +109,32 @@
    "type": "Feature",
    "properties": {
     "nameEn": null,
+    "category": "food",
+    "district": null,
+    "hours": null,
+    "cuisine": null,
+    "phone": null,
+    "major": false,
+    "id": "ev-bina",
+    "name": "Bina",
+    "kind": "cafe",
+    "osm": "node/5963654143",
+    "address": null,
+    "website": null,
+    "geocoded": "name"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.026468,
+     40.986422
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nameEn": null,
     "category": "culture",
     "district": null,
     "hours": null,
