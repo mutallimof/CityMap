@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T19:42:41.410Z",
+ "generated": "2026-12-15T23:33:31.363Z",
  "operators": {
   "turyol": {
-   "at": "2026-12-09T17:07:38.760Z",
+   "at": "2026-12-15T23:33:31.363Z",
    "status": "ok",
    "lines": {
     "turyol-kadikoy-karakoy-eminonu": "ok: 152 trips",
@@ -11,7 +11,7 @@
    }
   },
   "dentur": {
-   "at": "2026-12-14T19:42:41.410Z",
+   "at": "2026-12-15T23:33:31.363Z",
    "status": "failed",
    "lines": {
     "dentur-uskudar-kabatas": "failed: no departure columns on the page (kept the last good read)"
